@@ -1,0 +1,12 @@
+{
+  "duration": 16,
+  "voice": "p288",
+  "speed": 0.8,
+  "music": true,
+  "lines": [
+    {"start": 0.35, "end": 2.9, "text": "It starts with one tap."},
+    {"start": 3.35, "end": 7.1, "text": "We pack your order by hand, and seal it up safe."},
+    {"start": 7.6, "end": 11.8, "text": "Then it's on the road, and heading straight to you."},
+    {"start": 12.3, "end": 15.4, "text": "And just like that, it's at your door."}
+  ]
+}
